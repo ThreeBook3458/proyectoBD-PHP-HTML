@@ -1,0 +1,100 @@
+<html>
+    <style>
+        body{
+            background-color: rgb(0, 124, 128);
+        }
+        h1{
+                text-align: center;
+                font-size: 60px;
+                color: aliceblue;
+        }
+        input{
+                border-color: #08f7fe;
+                border-radius: 25px;
+                height: 70px;
+                width: 800px;
+                font-size: 50px;
+                background: linear-gradient(0deg, rgb(49, 52, 61) 17%, rgb(57, 57, 72) 55%, rgb(45, 45, 53)92%);
+                color: aliceblue;
+    
+        }
+        #text{
+            font-size: 1.5cm;
+        }
+        h2{
+            text-align: center;
+            font-size: 1.5cm;
+        }
+        ::placeholder{
+                color: rgb(255, 255, 255);
+        }
+           
+        table{
+                width: 850px;
+                height: 750px;
+                margin: 0 auto;
+                border: 5px solid rgb(59, 56, 56);
+        }
+        #formulario{
+                background: linear-gradient(0deg, rgb(49, 52, 61) 17%, rgb(57, 57, 72) 55%, rgb(45, 45, 53)92%);
+                height: 150px;
+                color: aliceblue;
+                border: 10px solid #08f7fe;
+        }
+        input[type=submit]:hover {
+            transform: scale(1.1);
+        }
+        button{
+            width: 250px;
+            height: 80px;
+            color: aliceblue;
+            background: linear-gradient(0deg, rgb(49, 52, 61) 17%, rgb(57, 57, 72) 55%, rgb(45, 45, 53)92%);
+            border: 7px solid #08f7fe;
+            font-size: 30px;
+        }
+        #bot{
+            border: none;
+            padding: 5px 5px;
+            text-decoration: none;
+            cursor: pointer;
+            transition: transform 0.3s;
+        
+            outline: none;
+            border-radius: 15px;
+            box-shadow: 0 0 5px #08f7fe, 0 0 5px #08f7fe, 0 0 10px #08f7fe, 0 0 30px #08f7fe;
+        }
+    </style>
+    <body>
+        <form action="altasp.php" method="post">
+
+            <table>
+                <tr>
+                <td><h1 id="formulario"> Formulario de altas</h1></td>
+            </tr>
+            <tr>
+                <td> <input type="text" name="nom" placeholder="Nombre"></td>
+            </tr>
+            <tr>
+                <td> <input type="text" name="emp" placeholder="Empresa"></td>
+            </tr>
+            <tr>
+                <td><input type="text" name="cor" placeholder="Correo"></td>
+            </tr>
+            <tr>
+                <td><input type="text" name="tel" placeholder="Telefono"></td>
+            </tr>
+            <tr>
+                <td><input type="number" name="id" placeholder="Id"></td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit" value="enviar datos" id="bot">
+                </td>
+            </tr>
+        </table>
+    </form>
+        <hr border=" 5px solid #08f7fe">
+        <a href="proveedores.html" target="_self" rel="noopener noreferrer"><button>regresar</button></a>
+        </div>
+    </body>
+</html>

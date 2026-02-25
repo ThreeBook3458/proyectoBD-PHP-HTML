@@ -1,0 +1,82 @@
+body{
+    background-color: black;
+    font-family: 'roboto',sans-serif;
+}
+footer{
+    color: white;
+}
+button{
+    border-radius: 20px;
+    color: black;
+    background-color: gold;
+}
+#titulo{
+    color: white;
+    font-size: 3cm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    height: 90vh;
+    background-size: cover;
+    background-position: center center;
+}
+.contenedor{
+    max-width: 800px;
+    margin: auto;
+}
+#cochest{
+    background-color: rgba(20,20,20);
+    color: white;
+    text-align: center;
+}
+#cochest .contenedor{
+    padding: 100px 0px;
+}
+#cochest h2{
+    margin-top: 0;
+}
+.modelos{
+    background-size: cover;
+    background-position: center center;
+    padding: 55px;
+    margin: 20px;
+    border-radius: 20px;
+}
+.modelos:first-child{
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.2)
+    )
+    ,url("IMG/productos.jpg");
+   
+}
+.modelos:nth-child(2){
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.2)
+    )
+    ,url("IMG/destinatario.jpg");
+    
+}
+.modelos:nth-child(3){
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.2)
+    )
+    ,url("IMG/trabajadores.jpg");
+    
+}
+.modelos:nth-child(4){
+    background-image: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.2),
+        rgba(0,0,0,0.2)
+    )
+    ,url("IMG/proveedor.jpg");
+    
+}
